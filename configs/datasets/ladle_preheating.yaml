@@ -1,0 +1,9 @@
+# 钢包预热：60 步历史（约 5 分钟一步）预报第 5 步（约 25 分钟后）温度；24 个过程训练（5 个作早停验证），8 个过程测试。
+# 训练池只取窗口内空气流量始终为 0 的窗口（训练中从未开过助燃空气）；测试流中开空气的窗口为变更段。
+name: ladle_preheating
+path: resources/datasets/ladle_preheating
+train_filter: {feature: 空气流量, max: 0.0}
+# 另两个训练工况（专用模型与标定各自独立）：
+regimes:
+  gas60: {feature: 煤气阀门开度, max: 0.6}   # 训练中煤气阀门从未开到 60% 以上
+  air04: {feature: 空气流量, max: 0.4}       # 训练中空气流量从未超过 0.4

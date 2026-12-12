@@ -1,0 +1,152 @@
+{
+  "dataset": "indpensim",
+  "prompt": {
+    "process_name": "青霉素补料分批发酵",
+    "target_name": "离线化验青霉素浓度",
+    "target_unit": "g/L",
+    "prediction_time": "当前记录时刻（化验样本对应的时刻）",
+    "sampling": "12 分钟一条",
+    "time_label": "批次已运行时间",
+    "time_unit": "h"
+  },
+  "variables": [
+    {
+      "name": "time_h",
+      "unit": "hour",
+      "role": "batch time feature",
+      "description": "Elapsed fermentation batch time, representing process stage and biological progression."
+    },
+    {
+      "name": "aeration",
+      "unit": "L/h",
+      "role": "gas supply control input",
+      "description": "Aeration rate controlling oxygen supply and gas-liquid mass transfer."
+    },
+    {
+      "name": "agitator_rpm",
+      "unit": "rpm",
+      "role": "mixing control input",
+      "description": "Agitator speed affecting mixing, oxygen transfer, and culture homogeneity."
+    },
+    {
+      "name": "sugar_feed",
+      "unit": "L/h",
+      "role": "substrate feed control input",
+      "description": "Sugar feed rate supplying carbon substrate for biomass growth and penicillin production."
+    },
+    {
+      "name": "acid",
+      "unit": "L/h",
+      "role": "pH control input",
+      "description": "Acid addition used to regulate fermentation pH."
+    },
+    {
+      "name": "base",
+      "unit": "L/h",
+      "role": "pH control input",
+      "description": "Base addition used to regulate fermentation pH."
+    },
+    {
+      "name": "cooling_water",
+      "unit": "L/h",
+      "role": "temperature control input",
+      "description": "Cooling water flow removing heat from the fermenter."
+    },
+    {
+      "name": "heating_water",
+      "unit": "L/h",
+      "role": "temperature control input",
+      "description": "Heating water flow adding heat to the fermenter."
+    },
+    {
+      "name": "wfi",
+      "unit": "L/h",
+      "role": "dilution or water feed input",
+      "description": "Water-for-injection related flow affecting dilution and broth volume."
+    },
+    {
+      "name": "air_head_pressure",
+      "unit": "bar",
+      "role": "gas headspace pressure state",
+      "description": "Air head pressure reflecting gas supply and vessel headspace condition."
+    },
+    {
+      "name": "dumped_broth",
+      "unit": "L/h",
+      "role": "broth removal input",
+      "description": "Dumped broth flow indicating removal of fermentation broth and inventory change."
+    },
+    {
+      "name": "do2",
+      "unit": "mg/L",
+      "role": "dissolved oxygen state observation",
+      "description": "Dissolved oxygen measurement reflecting oxygen availability and microbial metabolic demand."
+    },
+    {
+      "name": "volume",
+      "unit": "L",
+      "role": "vessel inventory state",
+      "description": "Fermenter liquid volume affected by feeds, removals, evaporation, and sampling."
+    },
+    {
+      "name": "weight",
+      "unit": "kg",
+      "role": "vessel inventory state",
+      "description": "Fermenter weight providing another online inventory measurement."
+    },
+    {
+      "name": "ph",
+      "unit": "pH",
+      "role": "biochemical state observation",
+      "description": "Fermentation pH, controlled by acid/base additions and important for productivity."
+    },
+    {
+      "name": "temp",
+      "unit": "K",
+      "role": "temperature state observation",
+      "description": "Fermenter temperature, controlled by heating and cooling and affecting biological kinetics."
+    },
+    {
+      "name": "co2_out",
+      "unit": "%",
+      "role": "off-gas composition observation",
+      "description": "Carbon dioxide in outlet gas, reflecting respiration and metabolic activity."
+    },
+    {
+      "name": "paa_flow",
+      "unit": "L/h",
+      "role": "precursor feed control input",
+      "description": "Phenylacetic-acid precursor feed flow related to penicillin biosynthesis."
+    },
+    {
+      "name": "oil_flow",
+      "unit": "L/h",
+      "role": "antifoam or oil addition input",
+      "description": "Oil or antifoam flow affecting broth condition and operational stability."
+    },
+    {
+      "name": "our",
+      "unit": "g/min",
+      "role": "metabolic rate observation",
+      "description": "Oxygen uptake rate, reflecting microbial respiration and metabolic intensity."
+    },
+    {
+      "name": "o2_out",
+      "unit": "%",
+      "role": "off-gas oxygen observation",
+      "description": "Oxygen concentration in outlet gas, coupled with aeration and oxygen uptake."
+    },
+    {
+      "name": "cer",
+      "unit": "g/h",
+      "role": "metabolic rate observation",
+      "description": "Carbon dioxide evolution rate, reflecting respiration and production-related metabolism."
+    },
+    {
+      "name": "ammonia_shots",
+      "unit": "kg",
+      "role": "nitrogen or pH-related pulse input",
+      "description": "Ammonia shot additions that may affect nitrogen availability, pH control, and broth chemistry."
+    }
+  ]
+}

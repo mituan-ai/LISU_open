@@ -1,0 +1,44 @@
+{
+  "dataset": "thickener_dewatering",
+  "prompt": {
+    "process_name": "浓密脱水",
+    "target_name": "底流浓度",
+    "target_unit": "质量分数（仿真量纲）",
+    "prediction_time": "当前分钟之后第 10 分钟",
+    "sampling": "1 分钟一条",
+    "time_label": null,
+    "time_unit": null
+  },
+  "variables": [
+    {
+      "name": "q_in",
+      "unit": "仿真体积流量尺度",
+      "role": "来料浆体流量观测",
+      "description": "进入浓密/脱水系统的浆体体积流量，直接反映可见负荷变化。"
+    },
+    {
+      "name": "p2",
+      "unit": "仿真压力尺度",
+      "role": "中部压力状态观测",
+      "description": "中部压力测量，反映压实、水力状态和过程动态。"
+    },
+    {
+      "name": "p3",
+      "unit": "仿真压力尺度",
+      "role": "底部压力状态观测",
+      "description": "底部压力测量，通过压力到浓度映射与底流浓度密切相关。"
+    },
+    {
+      "name": "phase_pressurizing",
+      "unit": "binary",
+      "role": "操作阶段指示",
+      "description": "升压阶段 one-hot 指示变量，表示系统当前是否处于升压阶段。"
+    },
+    {
+      "name": "phase_discharging",
+      "unit": "binary",
+      "role": "操作阶段指示",
+      "description": "卸压/脱水阶段 one-hot 指示变量，表示系统当前是否处于排放或脱水阶段。"
+    }
+  ]
+}

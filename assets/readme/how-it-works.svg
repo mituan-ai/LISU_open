@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
+  <title id="title">How LISU handles one record</title>
+  <desc id="desc">Four steps: the GRU's uncertainty gates the question, the LLM attributes the root cause, compares the record with a similar training record, and the calibrated answer updates the shared Gaussian process.</desc>
+  <rect width="1200" height="290" rx="20" fill="#F5F3EE"/>
+  <g transform="translate(64 40)">
+    <rect width="248" height="168" rx="14" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="168" rx="3" fill="#1D6B73"/>
+    <text x="28" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#1D6B73">01</text>
+    <text x="70" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#16191E">Gate</text>
+    <text x="28" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">GRU is unsure</text>
+    <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">about a record</text>
+  </g>
+  <path d="M317,124.0 h14 m-7,-6 l7,6 l-7,6" fill="none" stroke="#16191E" stroke-width="2"/>
+  <g transform="translate(338 40)">
+    <rect width="248" height="168" rx="14" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="168" rx="3" fill="#C2410C"/>
+    <text x="28" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#C2410C">02</text>
+    <text x="70" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#16191E">Attribute</text>
+    <text x="28" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">LLM names the</text>
+    <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">root cause</text>
+  </g>
+  <path d="M591,124.0 h14 m-7,-6 l7,6 l-7,6" fill="none" stroke="#16191E" stroke-width="2"/>
+  <g transform="translate(612 40)">
+    <rect width="248" height="168" rx="14" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="168" rx="3" fill="#C2410C"/>
+    <text x="28" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#C2410C">03</text>
+    <text x="70" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#16191E">Compare</text>
+    <text x="28" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">above or below a</text>
+    <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">similar training record?</text>
+  </g>
+  <path d="M865,124.0 h14 m-7,-6 l7,6 l-7,6" fill="none" stroke="#16191E" stroke-width="2"/>
+  <g transform="translate(886 40)">
+    <rect width="248" height="168" rx="14" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="168" rx="3" fill="#1D6B73"/>
+    <text x="28" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#1D6B73">04</text>
+    <text x="70" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#16191E">Update</text>
+    <text x="28" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">calibrated soft</text>
+    <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#5B6068">constraint on the GP</text>
+  </g>
+  <path d="M1010.0,214 v34 H188.0 v-28 m-7,10 l7,-10 l7,10" fill="none" stroke="#8A8F96" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="530" y="236" width="140" height="26" fill="#F5F3EE"/>
+  <text x="600" y="255" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#5B6068">next record</text>
+</svg>

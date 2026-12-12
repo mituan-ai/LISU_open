@@ -1,0 +1,3 @@
+# 浓密脱水底流浓度软测量：30 分钟历史估计 10 分钟后的底流浓度；600 分钟 episode 训练。
+name: thickener_dewatering
+path: resources/datasets/thickener_dewatering

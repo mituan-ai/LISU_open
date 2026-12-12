@@ -1,0 +1,5 @@
+{"streams": {
+  "L1": {"group": "effective", "regime": ""},
+  "L2": {"group": "control", "regime": "gas60"},
+  "L3": {"group": "control", "regime": "air04"}
+}}

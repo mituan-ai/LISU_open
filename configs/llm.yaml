@@ -1,0 +1,10 @@
+# 大模型登记表。地址与密钥取自 configs/env/api.local.env。
+# openai_compatible 只表示请求协议兼容 OpenAI，不表示模型厂商。
+default: deepseek-flash
+defaults:
+  provider: openai_compatible
+  max_tokens: 65536        # 留足思考与回答空间；输出截断记为失败
+  timeout_seconds: 600     # 流式接收时为相邻数据块之间的读取超时
+  stream: true
+models:
+  deepseek-flash: {base_url: "${LISU_LLM_BASE_URL}", api_key_env: LISU_LLM_API_KEY, reasoning_effort: low}

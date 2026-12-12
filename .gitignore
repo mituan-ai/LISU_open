@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.venv/
+.env
+
+configs/env/*.local.env
+
+# 检查点、标定、大模型缓存与运行输出都不提交
+outputs/
+
+*.pt
+*.log
+
+.vscode/

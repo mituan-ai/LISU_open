@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lisu-open"
+version = "0.1.0"
+description = "Open-source implementation of LISU: LLM-in-the-loop self-updating of industrial predictors"
+requires-python = ">=3.14"
+dependencies = [
+  "numpy",
+  "pyyaml",
+  "scipy",
+]
+
+[project.optional-dependencies]
+train = [
+  "torch",
+]
+llm = [
+  "openai",
+]
+dev = [
+  "ruff",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/lisu/methods/oracle.py" = ["E501"]  # 提示词模板

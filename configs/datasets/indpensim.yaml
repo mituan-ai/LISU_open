@@ -1,0 +1,3 @@
+# IndPenSim 离线青霉素浓度软测量：120 步历史（12 分钟一步）估计当前离线浓度；29 个配方批次训练（5 个作早停验证）。
+name: indpensim
+path: resources/datasets/indpensim

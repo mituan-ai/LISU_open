@@ -1,0 +1,13 @@
+# 专用模型（GRU）的结构与训练设置。
+gru: {hidden_size: 96, num_layers: 2, dropout: 0.2}
+device: cuda             # 没有 GPU 时自动改用 CPU
+max_epochs: 300
+batch_size: 128
+learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip_norm: 1.0
+early_stopping_patience: 40
+early_stopping_rel_delta: 0.0001   # 验证 RMSE 相对改善不足 0.01% 不计为改善
+scheduler_factor: 0.5
+scheduler_patience: 15
+min_lr: 0.00001

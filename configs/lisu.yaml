@@ -1,0 +1,31 @@
+# LISU 方法参数（三个数据集共用）。
+epsilon: 0.02            # 提问阈值（nats）
+budget_per_step: 2       # 每步至多提问次数 B
+recent_unjudged: 20      # U_t：同单元最近 20 条未判记录
+anchors_per_record: 64   # 进程坐标范围内按背景差异取最近的 64 条锚
+reattribute_every: 10    # 距上次归因满 10 条记录或出现新的超范围变量时重新归因
+nominal_fraction: 0.1    # 训练中恒定输入的名义尺度 sigma_nom（额定值的 10%）
+tau_delta: 1.0           # 盲区部分的先验尺度，以训练目标标准差为单位
+sharing_prior: [1.0, 0.5, 0.25]  # 共享程度 nu 的候选（均匀先验），由判定在线推断
+calibration_alpha: 0.1   # 可靠度同时下界的置信水平 1 - alpha
+calibration_groups: 5    # 标定按单元输入均值聚类的组数
+calibration_records: 400 # 标定抽取的训练记录数（按单元均分）
+
+# 各数据集的设置
+datasets:
+  indpensim:
+    delta_range: {mode: same_time, half_width: 12.0}   # 盲区范围取批次时间相差不超过 12 h 的训练窗口
+    delta_exclude: [time_h]                             # 时间变量本身不进入 delta，时间位置经乘积进入
+    progress: {kind: time, half_width: 12.0}            # 候选锚：批次时间 ±12 h
+    time_in_background: true
+  thickener_dewatering:
+    delta_range: {mode: global}
+    delta_exclude: []
+    progress: null                                      # 连续过程，不设进程坐标
+    time_in_background: false
+  ladle_preheating:
+    delta_range: {mode: global}
+    delta_exclude: []
+    progress: {kind: current_target, half_width: 0.015} # 当前温度 ±10 °C（MinMax 尺度 0.015）
+    time_in_background: true
+    nominal_scale: 0.1                                  # 恒定输入的名义尺度：MinMax 量程的 10%
